@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Keerthana Pamula — Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2563eb',
+            accent: '#1e293b'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .fade-up {
+      transform: translateY(12px);
+      opacity: 0;
+      transition: all .6s ease-out;
+    }
+    .fade-up.in-view {
+      transform: none;
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+
+<!-- Navbar -->
+<nav class="sticky top-0 bg-white/80 backdrop-blur border-b border-gray-200 z-40">
+  <div class="max-w-6xl mx-auto flex items-center justify-between py-3 px-4">
+    <a href="#home" class="text-lg font-semibold text-gray-800">Keerthana Pamula</a>
+    <div class="hidden md:flex gap-6 text-gray-700 text-base font-medium">
+      <a href="#education" class="hover:text-primary">Education</a>
+      <a href="#skills" class="hover:text-primary">Skills</a>
+      <a href="#experience" class="hover:text-primary">Internship</a>
+      <a href="#projects" class="hover:text-primary">Projects</a>
+      <a href="#achievements" class="hover:text-primary">Achievements</a>
+      <a href="#leadership" class="hover:text-primary">Leadership</a>
+      <a href="#contact" class="hover:text-primary">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<!-- Perfectly Aligned Hero Section -->
+<header id="home" class="bg-white">
+  <div class="max-w-6xl mx-auto px-6 py-10 fade-up" data-anim>
+    <div class="flex flex-col md:flex-row items-center md:items-center justify-between md:gap-10">
+      
+      <!-- Left: Text -->
+      <div class="flex-1 text-center md:text-left">
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-3">
+          Hi, I'm <span class="text-primary">Keerthana Pamula</span>
+        </h1>
+
+        <p class="text-gray-700 text-[17px] leading-relaxed md:leading-[1.8] max-w-2xl md:max-w-xl mb-5">
+          A passionate <span class="text-primary font-medium">Computer Science & Engineering</span> student 
+          who loves transforming innovative ideas into practical, impactful solutions. 
+          Skilled in <span class="text-primary font-medium">Web Development</span>, 
+          <span class="text-primary font-medium">Machine Learning</span>, and 
+          <span class="text-primary font-medium">Problem Solving</span>, I thrive at the intersection of logic and creativity.
+          <br><br>
+          With hands-on experience in <span class="font-medium">Python, Java, and C</span>, 
+          I constantly seek opportunities to learn emerging technologies and collaborate on projects 
+          that make technology more accessible and efficient.
+        </p>
+
+        <!-- Social Links -->
+        <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+          <a href="https://github.com/KeerthanaPamula" target="_blank"
+             class="px-5 py-2 border border-gray-300 rounded-md text-base hover:bg-gray-100 transition">GitHub</a>
+          <a href="https://www.linkedin.com/in/keerthana-pamula-12a0b0257" target="_blank"
+             class="px-5 py-2 border border-gray-300 rounded-md text-base hover:bg-gray-100 transition">LinkedIn</a>
+          <a href="https://leetcode.com/u/keerthana_86/" target="_blank"
+             class="px-5 py-2 border border-gray-300 rounded-md text-base hover:bg-gray-100 transition">LeetCode</a>
+        </div>
+
+        <!-- Resume Button -->
+        <div class="mt-5">
+          <a href="22B01A0586_Keerthana_Pamula.pdf" download
+             class="inline-block px-6 py-3 text-white text-base rounded-md font-medium shadow-md hover:shadow-lg transition"
+             style="background:linear-gradient(90deg,#2563eb,#1e40af);">
+            <i class="fa-solid fa-file-arrow-down mr-2"></i>Resume
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Profile Image -->
+      <div class="flex-shrink-0 mt-8 md:mt-0 md:-ml-10">
+        <img src="profile.jpg" alt="Keerthana Pamula"
+             class="w-64 h-64 rounded-full border-4 border-blue-100 shadow-md object-cover"/>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+
+<div class="border-t border-gray-200 my-12"></div>
+
+<main class="space-y-20 text-center">
+
+  <!-- Education -->
+  <section id="education">
+    <div class="max-w-5xl mx-auto fade-up" data-anim>
+      <h2 class="text-4xl font-bold text-primary mb-10">Education</h2>
+      <div class="grid md:grid-cols-3 gap-6 text-left">
+        <div class="bg-white shadow-sm border border-gray-100 rounded-lg p-6">
+          <h4 class="font-semibold text-xl text-gray-800">B.Tech — CSE</h4>
+          <p class="text-gray-700 text-base">Shri Vishnu Engineering College for Women (A), Bhimavaram</p>
+          <p class="text-primary text-base mt-1">2022 – Present | CGPA: 9.07</p>
+        </div>
+        <div class="bg-white shadow-sm border border-gray-100 rounded-lg p-6">
+          <h4 class="font-semibold text-xl text-gray-800">Intermediate</h4>
+          <p class="text-gray-700 text-base">Sri Chaitanya Junior College, Gudavalli</p>
+          <p class="text-primary text-base mt-1">2020 – 2022 | 96%</p>
+        </div>
+        <div class="bg-white shadow-sm border border-gray-100 rounded-lg p-6">
+          <h4 class="font-semibold text-xl text-gray-800">High School</h4>
+          <p class="text-gray-700 text-base">St. Ann’s School, Ponnur (ICSE)</p>
+          <p class="text-primary text-base mt-1">2020 | 90%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-gray-50 py-16">
+    <div class="max-w-4xl mx-auto fade-up" data-anim>
+      <h2 class="text-4xl font-bold text-primary mb-8">Technical Skills</h2>
+      <div class="grid md:grid-cols-2 gap-12 text-left">
+        <div>
+          <h3 class="font-semibold text-xl mb-3 text-gray-800">Programming Languages</h3>
+          <ul class="list-disc list-inside text-gray-700 space-y-2 text-base">
+            <li>C</li><li>Python</li><li>Java</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-xl mb-3 text-gray-800">Tools & Expertise</h3>
+          <ul class="list-disc list-inside text-gray-700 space-y-2 text-base">
+            <li>VS Code, Android Studio, Tableau, MATLAB, Jupyter Notebook</li>
+            <li>Web Development, App Development, Machine Learning</li>
+            <li>Problem Solving, Team Collaboration, Time Management</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internship -->
+  <section id="experience">
+    <div class="max-w-4xl mx-auto fade-up" data-anim>
+      <h2 class="text-4xl font-bold text-primary mb-8">Internship</h2>
+      <div class="bg-white border rounded-lg shadow-sm p-6 text-left">
+        <h4 class="font-semibold text-xl text-gray-800">Machine Learning Intern — APSCHE | SkillDzire</h4>
+        <p class="text-gray-600 text-base mt-1">May 2025 – June 2025 | Remote</p>
+        <p class="text-gray-700 text-base mt-3 leading-relaxed">
+          Developed and fine-tuned machine learning models for data preprocessing, analysis, and deployment. 
+          Collaborated with mentors to enhance prediction accuracy and participated in real-world AI use case development.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="bg-gray-50 py-16">
+    <div class="max-w-5xl mx-auto fade-up" data-anim>
+      <h2 class="text-4xl font-bold text-primary mb-8">Featured Projects</h2>
+      <div class="grid md:grid-cols-3 gap-6 text-left">
+        <div class="bg-white border rounded-lg p-6 shadow-sm">
+          <h4 class="font-semibold text-xl text-gray-800 mb-2">Let’s Celebrate — Campus Birthday Finder</h4>
+          <p class="text-gray-700 text-base leading-relaxed">
+            A web-based platform that enables students to manage and celebrate campus birthdays. 
+            Implemented using HTML, CSS, and JavaScript, it features event tracking, automated notifications, 
+            and responsive design to simplify coordination within college communities.
+          </p>
+        </div>
+
+        <div class="bg-white border rounded-lg p-6 shadow-sm">
+          <h4 class="font-semibold text-xl text-gray-800 mb-2">Multilevel Youth Obesity Classification</h4>
+          <p class="text-gray-700 text-base leading-relaxed">
+            Designed an intelligent ML model using MATLAB and Tableau to predict obesity levels among youth 
+            based on health and lifestyle patterns. Visualized insights through interactive dashboards to promote 
+            health awareness and early intervention.
+          </p>
+        </div>
+
+        <div class="bg-white border rounded-lg p-6 shadow-sm">
+          <h4 class="font-semibold text-xl text-gray-800 mb-2">Real-Time Spam Detection on Telegram</h4>
+          <p class="text-gray-700 text-base leading-relaxed">
+            Created a Python-powered Telegram bot integrated with MySQL to identify and filter spam messages in real time. 
+            Enhanced chat security and user experience through NLP techniques and automation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <div class="max-w-4xl mx-auto fade-up" data-anim>
+      <h2 class="text-4xl font-bold text-primary mb-8">Achievements & Certifications</h2>
+      <ul class="list-disc list-inside text-gray-700 text-base space-y-2 text-left max-w-xl mx-auto">
+        <li>3rd Place — YUKTHI Innovation Challenge, SVECW</li>
+        <li>NPTEL Certification in Machine Learning</li>
+        <li>Top 100 Coder among 300+ students in coding contests</li>
+        <li>Participant — 16-hour Hackathon by Google Developer Student Club</li>
+        <li>Completed 90-hour Industrial Training on Machine Learning</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Leadership -->
+  <section id="leadership" class="bg-gray-50 py-16">
+    <div class="max-w-4xl mx-auto fade-up" data-anim>
+      <h2 class="text-4xl font-bold text-primary mb-8">Leadership & Involvement</h2>
+      <div class="bg-white border rounded-lg p-6 shadow-sm text-left">
+        <h4 class="font-semibold text-xl text-gray-800">Member — Build Club, SVECW</h4>
+        <p class="text-gray-600 text-base mt-1">June 2023 – Present</p>
+        <p class="text-gray-700 text-base mt-3 leading-relaxed">
+          Collaborated in hackathons, tech workshops, and innovation drives. 
+          Contributed ideas and mentored peers in building real-world solutions 
+          fostering teamwork and leadership.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="max-w-3xl mx-auto fade-up" data-anim>
+      <h2 class="text-4xl font-bold text-primary mb-6">Get in Touch</h2>
+      <p class="text-gray-700 mb-3 text-base">
+        <i class="fas fa-envelope text-primary mr-2"></i>
+        <a href="mailto:keerthanapamula719@gmail.com" class="text-primary underline">keerthanapamula719@gmail.com</a>
+        • <i class="fas fa-phone text-primary mx-2"></i> +91 9154228369
+      </p>
+      <div class="mt-4 flex justify-center gap-4">
+        <a href="https://github.com/KeerthanaPamula"
+           class="px-5 py-2 rounded-md border text-base hover:bg-gray-100 transition">GitHub</a>
+        <a href="https://www.linkedin.com/in/keerthana-pamula-12a0b0257"
+           class="px-5 py-2 rounded-md border text-base hover:bg-gray-100 transition">LinkedIn</a>
+        <a href="https://leetcode.com/u/keerthana_86/"
+           class="px-5 py-2 rounded-md border text-base hover:bg-gray-100 transition">LeetCode</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="py-10 text-center text-gray-500 border-t border-gray-200 mt-12">
+  <p>© 2025 Keerthana Pamula — Designed with clarity & professionalism</p>
+</footer>
+
+<script>
+const io=new IntersectionObserver((e)=>{e.forEach((x)=>{if(x.isIntersecting)x.target.classList.add("in-view")})},{threshold:.12});
+document.querySelectorAll("[data-anim]").forEach((el)=>io.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach((a)=>a.addEventListener("click",(e)=>{e.preventDefault();document.querySelector(a.getAttribute("href")).scrollIntoView({behavior:"smooth"})}));
+</script>
+
+</body>
+</html>
+
+
